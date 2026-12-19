@@ -1,6 +1,6 @@
 # FirstLap AI
 
-[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Demo update: 2026-12-20 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
 
 FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
 
@@ -16,3 +16,7 @@ No deployment credentials are part of this repository. Public source visibility 
 ## Demo update · 20 December 2026
 
 The live demo now offers six sample inputs from **New diagnosis → Try a sample**. The three new reports cover a missing ROS Noetic installation, an unbuilt workspace, and an unsourced ROS environment. The six buttons use the FirstLap theme, adapt to mobile, and populate the form without submitting it. The original competition archive above is unchanged.
+
+### Demo update v2
+
+The two Shared Brain demo cards and their descriptions now follow the interface language. This version retains the six diagnosis samples and includes the hosted sign-in form startup and deferred 3D loading changes. Previous downloads are preserved.
