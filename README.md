@@ -1,0 +1,14 @@
+# FirstLap AI
+
+[Download the source code (ZIP)](FirstLap-AI-OPC-Source.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+
+FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
+
+- **Hosted demo:** https://firstlap-ai-dashboard.onrender.com/ · **Create a test account:** https://firstlap-ai-dashboard.onrender.com/join
+- Judges can create a normal account without an invitation. The hosted demo uses simulation and isolated sample records, not a live robot or a shared admin account.
+- See the included README for the local ROS Noetic/Ubuntu 20.04 workflow. In WSL, enter the extracted folder, run `bash install_firstlap.sh` and then `bash start_firstlap.sh`. Use the loopback URL printed by the launcher.
+- The Assistant supports English, French, Arabic, Simplified Chinese and Russian. Routine help does not use credits. Hosted AI uses a server-side key with a shared ¥10 cap. Setup Report, Error Message, or both can be diagnosed. Only fixed topic labels, never raw reports or logs, go to the hosted AI diagnostic helper.
+- The optional TianRacer mesh and poster are excluded from this source snapshot; the public hosted demo still has the interactive viewer. Get the ROS/Gazebo dependencies directly from [Tianbot](https://github.com/tianbot/tianracer) and see `ROBOT_SOURCES.md`. Upstream redistribution is not implied. This snapshot contains no private Git history, production data, credentials or API keys.
+- Release reference: hosted source revision `cd57f34`. Prototype and simulations, not physical-hardware certification.
+
+No deployment credentials are part of this repository. Public source visibility does not grant a license for third-party assets; see each upstream project’s terms.
