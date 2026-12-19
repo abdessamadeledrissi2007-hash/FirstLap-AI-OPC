@@ -1,6 +1,6 @@
 # FirstLap AI
 
-[Download the source code (ZIP)](FirstLap-AI-OPC-Source.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Demo update: 2026-12-20 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
 
 FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
 
@@ -12,3 +12,7 @@ FirstLap is an independent robotics software diagnostics prototype by Abdessamad
 - Release reference: hosted source revision `cd57f34`. Prototype and simulations, not physical-hardware certification.
 
 No deployment credentials are part of this repository. Public source visibility does not grant a license for third-party assets; see each upstream project’s terms.
+
+## Demo update · 20 December 2026
+
+The live demo now offers six sample inputs from **New diagnosis → Try a sample**. The three new reports cover a missing ROS Noetic installation, an unbuilt workspace, and an unsourced ROS environment. The six buttons use the FirstLap theme, adapt to mobile, and populate the form without submitting it. The original competition archive above is unchanged.
