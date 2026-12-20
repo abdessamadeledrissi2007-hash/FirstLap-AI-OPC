@@ -1,6 +1,6 @@
 # FirstLap AI
 
-[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest Shared Brain access update v8 (ZIP)](FirstLap-AI-Shared-Brain-Access-2026-12-20-v8.zip) · [Button styles update v7 (ZIP)](FirstLap-AI-Button-Styles-2026-12-20-v7.zip) · [Button feedback update v6 (ZIP)](FirstLap-AI-Button-Feedback-2026-12-20-v6.zip) · [Interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest verified update v9 (ZIP)](FirstLap-AI-Verified-Update-2026-12-20-v9.zip) · [Shared Brain access update v8 (ZIP)](FirstLap-AI-Shared-Brain-Access-2026-12-20-v8.zip) · [Button styles update v7 (ZIP)](FirstLap-AI-Button-Styles-2026-12-20-v7.zip) · [Button feedback update v6 (ZIP)](FirstLap-AI-Button-Feedback-2026-12-20-v6.zip) · [Interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
 
 FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
 
@@ -45,3 +45,7 @@ Primary actions have a steady deep-blue style. Secondary buttons show blue feedb
 ## Shared Brain access v8
 
 Public accounts can open the [Shared Brain overview](https://firstlap-ai-dashboard.onrender.com/shared-brain) directly, including when signing in. Example knowledge and reviews do not expose private records.
+
+## Verified update v9
+
+Latest testable source bundle: Gazebo identity and scan state, reviewed cross-account Shared Brain summaries, official Clone/Build diagnosis, and a robot connection guide. Local Gazebo and isolated PostgreSQL tests passed; no test on physical hardware is claimed. The original OPC file and earlier versions remain available.
