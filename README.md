@@ -1,6 +1,6 @@
 # FirstLap AI
 
-[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest button feedback update v6 (ZIP)](FirstLap-AI-Button-Feedback-2026-12-20-v6.zip) · [Interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest button styles update v7 (ZIP)](FirstLap-AI-Button-Styles-2026-12-20-v7.zip) · [Button feedback update v6 (ZIP)](FirstLap-AI-Button-Feedback-2026-12-20-v6.zip) · [Interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
 
 FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
 
@@ -37,3 +37,7 @@ Connect a robot separates real ROS connections in the local application from the
 ## Button feedback v6
 
 The last activated dashboard control remains blue, including in Robot Connection and Shared Brain. Disabled states and connection results are unchanged.
+
+## Button styles v7
+
+Primary actions have a steady deep-blue style. Secondary buttons show blue feedback while pressed without keeping a general last-click highlight. All other application behavior is unchanged.
