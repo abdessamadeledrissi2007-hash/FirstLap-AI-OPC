@@ -1,6 +1,6 @@
 # FirstLap AI
 
-[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
+[Original OPC submission (ZIP)](FirstLap-AI-OPC-Source.zip) · [Latest button feedback update v6 (ZIP)](FirstLap-AI-Button-Feedback-2026-12-20-v6.zip) · [Interface update v5 (ZIP)](FirstLap-AI-Interface-Update-2026-12-20-v5.zip) · [Demo update v4 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v4.zip) · [Demo update v3 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v3.zip) · [Demo update v2 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20-v2.zip) · [Demo update v1 (ZIP)](FirstLap-AI-Demo-Update-2026-12-20.zip) · [Open the hosted demo](https://firstlap-ai-dashboard.onrender.com/) · [Create a demo account](https://firstlap-ai-dashboard.onrender.com/join)
 
 FirstLap is an independent robotics software diagnostics prototype by Abdessamad El Edrissi. It is not affiliated with Tianbot.
 
@@ -33,3 +33,7 @@ Guided Repair opens the signed-in demo workbench. Preview a sample controller fa
 ## Interface update v5
 
 Connect a robot separates real ROS connections in the local application from the optional hosted simulation. Full Health Scan appears after connection. Shared Brain sample submissions retain the entered solution and evidence and stay isolated by account. The original OPC snapshot is unchanged.
+
+## Button feedback v6
+
+The last activated dashboard control remains blue, including in Robot Connection and Shared Brain. Disabled states and connection results are unchanged.
